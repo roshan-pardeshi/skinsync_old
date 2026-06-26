@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">skin sync</string>
+    <string-array name="skin_type">
+        <item>Oily</item>
+        <item>Dry</item>
+        <item>Combination</item>
+        <item>Sensitive</item>
+    </string-array>
+
+    <string-array name="skin_concern">
+        <item>Acne</item>
+        <item>Pimples</item>
+        <item>Dark Spots</item>
+        <item>Dryness</item>
+    </string-array>
+
+</resources>

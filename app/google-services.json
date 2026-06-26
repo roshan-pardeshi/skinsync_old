@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "758721539220",
+    "project_id": "skin-sync-app",
+    "storage_bucket": "skin-sync-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:758721539220:android:88df4cd430d84c6601d881",
+        "android_client_info": {
+          "package_name": "com.example.skinsync"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwA9uMVE0L8RDJW92w7_ZudxiTBDSs3-E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

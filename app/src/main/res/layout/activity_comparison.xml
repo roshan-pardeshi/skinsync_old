@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <!-- Title -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Before &amp; After Comparison"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="30dp" />
+
+        <!-- Before -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Before"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:layout_marginBottom="10dp" />
+
+        <ImageView
+            android:id="@+id/imgBefore"
+            android:layout_width="250dp"
+            android:layout_height="250dp"
+            android:background="#2A2A2A"
+            android:scaleType="centerCrop" />
+
+        <Button
+            android:id="@+id/btnBefore"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Upload Before Image"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#7B61FF"
+            android:layout_marginTop="15dp" />
+
+        <!-- After -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="After"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:layout_marginTop="30dp"
+            android:layout_marginBottom="10dp" />
+
+        <ImageView
+            android:id="@+id/imgAfter"
+            android:layout_width="250dp"
+            android:layout_height="250dp"
+            android:background="#2A2A2A"
+            android:scaleType="centerCrop" />
+
+        <Button
+            android:id="@+id/btnAfter"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Upload After Image"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#00C853"
+            android:layout_marginTop="15dp" />
+
+        <!-- Result -->
+
+        <TextView
+            android:id="@+id/tvResult"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Improvement Result Will Appear Here"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:layout_marginTop="40dp" />
+
+    </LinearLayout>
+
+</ScrollView>

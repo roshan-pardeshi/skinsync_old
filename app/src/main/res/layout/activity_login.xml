@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#EEF2FF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="28dp">
+
+        <!-- Logo / Title -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=" Skin Sync"
+            android:textSize="34sp"
+            android:textStyle="bold"
+            android:textColor="#5B4BFF"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Smart Skincare Assistant"
+            android:textSize="16sp"
+            android:textColor="#666666"
+            android:layout_marginBottom="40dp" />
+
+        <!-- Card -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="24dp"
+            android:elevation="8dp">
+
+            <!-- Email -->
+
+            <EditText
+                android:id="@+id/etEmail"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Enter Email"
+                android:inputType="textEmailAddress"
+                android:textSize="16sp"
+                android:padding="14dp"
+                android:backgroundTint="#5B4BFF"
+                android:layout_marginBottom="18dp" />
+
+            <!-- Password -->
+
+            <EditText
+                android:id="@+id/etPassword"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Enter Password"
+                android:inputType="textPassword"
+                android:importantForAutofill="no"
+                android:textSize="16sp"
+                android:padding="14dp"
+                android:backgroundTint="#5B4BFF"
+                android:layout_marginBottom="28dp" />
+
+            <!-- Login Button -->
+
+            <Button
+                android:id="@+id/btnLogin"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="Login"
+                android:textAllCaps="false"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#5B4BFF"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Register Button -->
+
+            <Button
+                android:id="@+id/btnRegister"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="Create New Account"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#5B4BFF"
+                android:backgroundTint="#E8E6FF" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
