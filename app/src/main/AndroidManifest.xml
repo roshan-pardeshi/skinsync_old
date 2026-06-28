@@ -96,9 +96,7 @@
             android:name=".SkinScoreActivity"
             android:exported="false" />
 
-        <activity
-            android:name=".ComparisonActivity"
-            android:exported="false" />
+        
 
         <activity
             android:name=".WaterReminderActivity"
